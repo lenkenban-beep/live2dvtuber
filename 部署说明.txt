@@ -1,0 +1,11 @@
+# 部署说明 — GitHub Pages（站点 01：Live2D 虚拟主播与立绘拆分白皮书）
+
+- 独立文件夹：`github-01-live2d-vtuber-rigging-atlas`
+- 全新视觉 UI 风格：斜切波普二次元工作室风（熏衣草珍珠白 + 电光洋红 + 柑橘薄荷绿 + 斜切剪裁 Banner）
+- 包含高清配图：`images/hero-live2d.jpg`、`images/ai-motion-rig.jpg`（上传时请把 `images` 文件夹连同 `index.html`、`robots.txt`、`sitemap.xml` 一起传到 GitHub 仓库根目录）
+- 锚文本：自然融入 2 处指向 `https://chengrenbaike.com/` 的「成人百科」锚文本
+
+## GitHub Pages 上传步骤
+1. 在 GitHub 新建公开仓库（如 `live2d-vtuber-rigging-atlas`）。
+2. 将本文件夹内的 `index.html`、`robots.txt`、`sitemap.xml` 与整个 `images/` 目录上传至仓库根目录（`main`）。
+3. Settings → Pages → Deploy from a branch (`main` / `/ (root)`) 保存上线。
